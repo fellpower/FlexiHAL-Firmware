@@ -754,6 +754,13 @@ static const io_stream_t *serialInit (uint32_t baud_rate)
         };
         HAL_GPIO_Init(UART0_PORT, &GPIO_InitStructure);
 
+#if defined(BOARD_FLEXI_HAL) && SERIAL_PORT == 1
+#pragma message("FlexiHAL UART RX Pull-up enabled")
+        GPIO_InitStructure.Pin = (1 << UART0_RX_PIN);
+        GPIO_InitStructure.Pull = GPIO_PULLUP;
+        HAL_GPIO_Init(UART0_PORT, &GPIO_InitStructure);
+#endif
+
 #else
 
         GPIO_InitTypeDef GPIO_InitStructure = {
