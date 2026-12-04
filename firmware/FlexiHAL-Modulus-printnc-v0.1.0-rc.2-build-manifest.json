@@ -1,0 +1,49 @@
+{
+  "environment": "f446re_flexi_cnc_printnc",
+  "version": "v0.1.0-rc.2",
+  "commit": "355398d7b28ff8c3b81b9b2ca17e73138abb7df9",
+  "source_dirty": false,
+  "submodules": [
+    "bcdc804073a313190003acfb1aacbb73c0484be3 atci (heads/main)",
+    " 29c1c115eef9d1dae1b11c488805576ee8718953 bluetooth (29c1c11)",
+    " 8dca7c127ee98911490454a3d7d1cd365f8ac3b4 eeprom (8dca7c1)",
+    " 93e447d902020c19ce105a49d511426640a8e02b embroidery (93e447d)",
+    " 3e103ff35794731c8c54982ef1c466a8adfa232d encoder (3e103ff)",
+    " c5c3613c8d311b43427ec32d551a1e62a5a68531 fans (c5c3613)",
+    " 031d59cac5db9c4acc179a5919a17698c3219326 flexihal_atc (031d59c)",
+    " 2a0f42c146c0a13751bf6755fda30d7a0cc7470f grbl (heads/master-27-g2a0f42c)",
+    " 199ca7e28ffb92eabea6493beeafcb67e49936db keypad (heads/Interactive_Jog)",
+    " 3110715da1eb34b5448c5be3de00b4d65b7e22f5 laser (3110715)",
+    " d33fceef34490a56ad5db6dc0b5d38553f9883a3 motors (d33fcee)",
+    " 302fc11e16550b28625b5f152ef97430a73d8b78 networking (302fc11)",
+    " 1b72cfa883c514e006128ae43335107ab7b8c6e0 odometer (1b72cfa)",
+    " 76dbbc1420dd9773b1008a21f9d97b266f564bc9 openpnp (heads/main)",
+    " a5e94494542f881f57a2833c75426461d7480a8d plasma (a5e9449)",
+    " b0eead8529bee0884a49b2669009f5bfadb2e0fc plugins (b0eead8)",
+    " df20993babdc75fe0d042b11ed6f752a121661e7 probe_plugin (heads/main-1-gdf20993)",
+    " b56a2dab9721e92f585fdc8da76dd85f53e63684 sdcard (b56a2da)",
+    " f193c7dca1e2fa4f1fa2395ca8ec3c1a801e7637 spindle (heads/master-1-gf193c7d)",
+    " e0ab000b5a27d99ca67221a2d25b9ac247ae685a trinamic (e0ab000)",
+    " 7474c46de587cfde140d7a8507dda3fdc2ded479 webui (7474c46)"
+  ],
+  "platformio": "PlatformIO Core, version 6.1.19",
+  "platform": "ststm32@19.7.1",
+  "packages": {
+    "framework-stm32cubef4": "1.26.2",
+    "toolchain-gccarmnoneeabi": "1.70201.0",
+    "tool-ldscripts-ststm32": "0.2.0",
+    "tool-scons": "4.40801.0"
+  },
+  "compiler": "arm-none-eabi-gcc.exe (GNU Tools for Arm Embedded Processors 7-2017-q4-major) 7.2.1 20170904 (release) [ARM/embedded-7-branch revision 255204]",
+  "settings": {
+    "MPG_ENABLE": "2",
+    "KEYPAD_ENABLE": "0",
+    "STATUS_LIGHT_ENABLE": "0",
+    "MPG_STREAM": "0"
+  },
+  "file": "FlexiHAL-Modulus-printnc-v0.1.0-rc.2.uf2",
+  "sha256": "e580730fe972b642343a5e34ec69848a88ddaf10baa2560b5e36c6930121e496",
+  "hardware_tested": false,
+  "functional_corrections_hardware_tested": true,
+  "final_binary_flashed_separately": false
+}

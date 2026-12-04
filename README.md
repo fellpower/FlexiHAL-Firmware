@@ -12,28 +12,34 @@ branch `F446_Flexi_HAL`, baseline `bd233169ef05596c463c73416007f2f2caa97128`.
 **For a PrintNC with an STM32F446 FlexiHAL, three axes (X/Y/Z), dual Y motors
 and Y auto-squaring, use this UF2 to connect Modulus through the ESP32-S3 UART bridge.**
 
-**[Download PrintNC UF2 v0.1.0-rc.1](https://github.com/fellpower/FlexiHAL-Firmware/raw/refs/heads/F446_Flexi_HAL/firmware/FlexiHAL-Modulus-printnc-v0.1.0-rc.1.uf2)**
+**[Download PrintNC UF2 v0.1.0-rc.2](https://github.com/fellpower/FlexiHAL-Firmware/raw/refs/heads/F446_Flexi_HAL/firmware/FlexiHAL-Modulus-printnc-v0.1.0-rc.2.uf2)**
 
 The file is also included in this repository under
-[`firmware/FlexiHAL-Modulus-printnc-v0.1.0-rc.1.uf2`](firmware/FlexiHAL-Modulus-printnc-v0.1.0-rc.1.uf2).
-No compilation is needed for this configuration.
+[`firmware/FlexiHAL-Modulus-printnc-v0.1.0-rc.2.uf2`](firmware/FlexiHAL-Modulus-printnc-v0.1.0-rc.2.uf2).
+The build manifest is available at
+[`firmware/FlexiHAL-Modulus-printnc-v0.1.0-rc.2-build-manifest.json`](firmware/FlexiHAL-Modulus-printnc-v0.1.0-rc.2-build-manifest.json).
 
 - Modulus UART MPG enabled (`MPG_ENABLE=2`), keypad disabled (`KEYPAD_ENABLE=0`),
   statuslight plugin removed.
 - Includes Y auto-squaring, VFD/Modbus support, probe protection, FlexiHAL ATC,
   acceleration profiles, E-stop and safety-door support.
 - Ethernet/Telnet, SD card, WebUI and Bluetooth are disabled in this variant.
+- FlexiHAL UART RX uses the internal pull-up.
+- Probe Protection `$458` accepts the physical AUX number used by `ioport_claim()`;
+  for the separate toolsetter on PC14, configure `$458=6`. A failed AUX claim prevents
+  a toolsetter probe move from starting.
+- The UART RX pull-up and separate AUX toolsetter protection corrections have both
+  been successfully tested on real hardware. The final rc.2 binary was not flashed
+  separately, so this exact build remains unverified on hardware.
 - Machine-specific settings, including steps/mm, travel limits and VFD settings,
   must match your machine. For other axis configurations, choose the corresponding
   variant from the table below.
 
-This is the unchanged asset from [release v0.1.0-rc.1](https://github.com/fellpower/FlexiHAL-Firmware/releases/tag/v0.1.0-rc.1),
-built from source commit `2d0df043d48c09e2334d692427fdd77442b21c06`.
-It passed the software build and UF2 checks; **hardware testing of this prerelease
-is still pending**. Flash through the existing FlexiHAL UF2 bootloader.
+Built from source commit `355398d7b28ff8c3b81b9b2ca17e73138abb7df9` with probe plugin
+commit `df20993babdc75fe0d042b11ed6f752a121661e7`. The build and UF2 checks passed.
 
-SHA-256: `a8a83795c338034f996ed2afd696261fccad4100948a42abe7adb3f49eda9417`.
-The versioned file stays tied to that release; later source edits do not update it.
+SHA-256: `e580730fe972b642343a5e34ec69848a88ddaf10baa2560b5e36c6930121e496`.
+The previous rc.1 file remains unchanged.
 
 ## Modulus changes
 
