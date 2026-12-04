@@ -41,7 +41,7 @@
 	url = https://github.com/grblHAL/Plugin_encoder
 [submodule "probe_plugin"]
 	path = probe_plugin
-	url = https://github.com/Expatria-Technologies/grblhal_probe_plugin
+	url = https://github.com/fellpower/grblhal_probe_plugin.git
 [submodule "fans"]
 	path = fans
 	url = https://github.com/grblHAL/Plugin_fans/
